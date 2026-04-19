@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  digital-twin-proxy:
+    build: .
+    container_name: digital-twin-proxy
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - SUPABASE_URL=${SUPABASE_URL}
+      - SUPABASE_KEY=${SUPABASE_KEY}
+      - GITHUB_TOKEN=${GITHUB_TOKEN}
+      - LINKEDIN_TOKEN=${LINKEDIN_TOKEN}
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN}
+      - TELEGRAM_CHAT_ID=${TELEGRAM_CHAT_ID}
+      - ENVIRONMENT=production
+      - LOG_LEVEL=INFO
+    volumes:
+      - ./config:/app/config
+      - ./logs:/app/logs
+    restart: unless-stopped
+    networks:
+      - digital-twin
+
+networks:
+  digital-twin:
+    driver: bridge

@@ -1,0 +1,69 @@
+# Sample initial persona chunks for bootstrapping
+
+chunks:
+  - content: "Built and led SachAI - an AI-powered fact verification system using large language models and distributed networks for real-time evidence correlation"
+    content_type: "project_description"
+    domain: ["ml_ai", "backend_dev"]
+    recency: "2025-06"
+    confidence: "high"
+    audience_suitability: ["recruiter", "dev"]
+    metadata:
+      project_status: "active"
+      github_url: "https://github.com/yourusername/sachmai"
+
+  - content: "6+ years of backend development experience with Python, Go, and Rust. Specialized in distributed systems, microservices architecture, and high-throughput data processing. Led teams of 5+ engineers on production systems handling 1M+ requests/day"
+    content_type: "experience"
+    domain: ["backend_dev"]
+    recency: "2025-06"
+    confidence: "high"
+    audience_suitability: ["recruiter"]
+    metadata:
+      years_experience: 6
+
+  - content: "Digital forensics toolkit for automated evidence analysis. Implemented semantic search using embeddings for pattern detection in digital artifacts. 500+ GitHub stars"
+    content_type: "project_description"
+    domain: ["digital_forensics", "backend_dev"]
+    recency: "2025-05"
+    confidence: "high"
+    audience_suitability: ["recruiter", "dev"]
+
+  - content: "Deep expertise in: Python Django/FastAPI, PostgreSQL optimization, Redis caching, message queues (RabbitMQ/Kafka), Docker/Kubernetes, CI/CD pipelines, LLM integrations (Claude, GPT-4)"
+    content_type: "skill"
+    domain: ["backend_dev", "ml_ai"]
+    recency: "2025-06"
+    confidence: "high"
+    audience_suitability: ["recruiter", "dev"]
+
+  - content: "Passionate about evidence-based decision making, building scalable systems, and mentoring junior engineers. Strong communicator comfortable presenting technical concepts to non-technical audiences"
+    content_type: "experience"
+    domain: ["backend_dev"]
+    recency: "2025-06"
+    confidence: "high"
+    audience_suitability: ["recruiter"]
+    metadata:
+      soft_skills: ["communication", "leadership", "mentoring"]
+
+  - content: "Looking for: Backend Engineer, ML/Data Engineer, or Digital Forensics roles. Preferring remote work or companies in Lucknow/Delhi NCR region. 2-week notice period"
+    content_type: "experience"
+    domain: ["backend_dev", "ml_ai", "digital_forensics"]
+    recency: "2025-06"
+    confidence: "high"
+    audience_suitability: ["recruiter"]
+    metadata:
+      preferences: "remote_preferred"
+
+  - content: "Hard NOSs: Pure sales roles, non-technical PM positions, fixed-hours office-only roles. Looking for growth opportunities with cutting-edge tech"
+    content_type: "experience"
+    domain: ["backend_dev"]
+    recency: "2025-06"
+    confidence: "high"
+    audience_suitability: ["recruiter"]
+    metadata:
+      hard_nos: ["sales", "non_technical_pm", "office_only"]
+
+  - content: "Recent blog post highlight: Building production ML systems - key lessons from deploying SachAI's inference pipeline. Trade-offs between latency, accuracy, and cost"
+    content_type: "blog_post"
+    domain: ["ml_ai", "backend_dev"]
+    recency: "2025-06"
+    confidence: "medium"
+    audience_suitability: ["dev"]
